@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Creation Service Request</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #0c0c0c;
+        color: #fff;
+        overflow-x: hidden;
+    }
+
+    /* Golden Sparkle Background */
+    .gold-bg {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(circle, rgba(241,198,5,0.15) 1px, transparent 1px);
+        background-size: 50px 50px;
+        animation: moveBg 10s linear infinite;
+        z-index: -1;
+    }
+    @keyframes moveBg {
+        from { background-position: 0 0; }
+        to { background-position: 100px 100px; }
+    }
+
+    header {
+        text-align: center;
+        padding: 30px 20px;
+    }
+    header h1 {
+        font-size: 36px;
+        color: #f1c605;
+        text-shadow: 0 0 15px rgba(241,198,5,0.7);
+    }
+    header p {
+        font-size: 18px;
+        color: #ddd;
+        max-width: 600px;
+        margin: auto;
+    }
+
+    form {
+        background: rgba(20, 20, 20, 0.9);
+        max-width: 700px;
+        margin: 30px auto;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(241,198,5,0.3);
+        backdrop-filter: blur(6px);
+        animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    label {
+        display: block;
+        margin: 15px 0 5px;
+        font-weight: bold;
+        color: #f1c605;
+    }
+
+    input, textarea, select {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        background: #1a1a1a;
+        color: white;
+        font-size: 16px;
+        transition: 0.3s;
+        box-sizing: border-box;
+    }
+    input:focus, textarea:focus, select:focus {
+        outline: none;
+        box-shadow: 0 0 10px #f1c605;
+        background: #222;
+    }
+    textarea {
+        resize: vertical;
+        min-height: 100px;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 12px 25px;
+        background: linear-gradient(90deg, #f1c605, #fff6b7);
+        border: none;
+        border-radius: 8px;
+        color: #000;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        width: 100%;
+    }
+    button:hover {
+        box-shadow: 0 0 15px #f1c605;
+        transform: scale(1.05);
+    }
+    button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+    .form-note {
+        text-align: center;
+        color: #aaa;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+</style>
+</head>
+<body>
+
+<div class="gold-bg"></div>
+
+<header>
+    <h1>Website Creation Service Request</h1>
+    <p>Fill out the following form to provide us with all the details of your idea, and we will transform it into a professional website that meets your goals.</p>
+</header>
+
+<!--
+    IMPORTANT: هذا النموذج مربوط بنفس نموذج Formspree المشترك لكل نماذج Codella.
+    استبدلي YOUR_FORMSPREE_ID بنفس الكود المستخدم في باقي الصفحات (Contact Us, Mobile App, إلخ)
+    حتى تصل كل الطلبات لبريد codella132@gmail.com.
+-->
+<form id="requestForm" action="https://formspree.io/f/mwlejnez" method="POST">
+    <input type="hidden" name="form_type" value="Website Creation Request">
+
+    <label>Full Name</label>
+    <input type="text" name="full_name" required>
+
+    <label>Email</label>
+    <input type="email" name="email" required>
+
+    <label>Phone Number</label>
+    <input type="tel" name="phone">
+
+    <label>Website Title Idea</label>
+    <input type="text" name="website_title" required>
+
+    <label>Project Description</label>
+    <textarea name="description" required></textarea>
+
+    <label>Website Purpose</label>
+    <select name="purpose" required>
+        <option value="">Select Website Purpose</option>
+        <option>Selling Products</option>
+        <option>Showcase Services</option>
+        <option>Share Content</option>
+        <option>Personal Website</option>
+    </select>
+
+    <label>Number of Pages</label>
+    <input type="number" name="pages" min="1">
+
+    <label>Preferred Colors</label>
+    <input type="text" name="colors" placeholder="Example: Gold, Black">
+
+    <label>Website Language</label>
+    <select name="language">
+        <option>Arabic</option>
+        <option>English</option>
+        <option>Multi-language</option>
+    </select>
+
+    <label>Time Required to Build the Website (Days)</label>
+    <input type="number" name="timeframe_days">
+
+    <label>Estimated Budget</label>
+    <input type="number" name="budget">
+
+    <button type="submit">Submit Request</button>
+    <p class="form-note">Your request will be sent directly to Codella's team.</p>
+</form>
+
+<script>
+    const form = document.getElementById('requestForm');
+
+    form.addEventListener('submit', async function (event) {
+        event.preventDefault();
+
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const originalHTML = submitBtn.innerHTML;
+
+        if (form.action.includes('YOUR_FORMSPREE_ID')) {
+            alert('يرجى إكمال ربط النموذج بـ Formspree أولاً (راجعي التعليق أعلى وسم <form> في هذا الملف).');
+            return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = 'Sending...';
+
+        try {
+            const response = await fetch(form.action, {
+                method: 'POST',
+                body: new FormData(form),
+                headers: { 'Accept': 'application/json' }
+            });
+
+            if (response.ok) {
+                alert('تم إرسال طلبك بنجاح! سنتواصل معك قريبًا.');
+                form.reset();
+            } else {
+                alert('حدث خطأ أثناء الإرسال، حاولي مرة أخرى أو راسلينا مباشرة عبر البريد الإلكتروني.');
+            }
+        } catch (error) {
+            alert('خطأ في الاتصال بالإنترنت، تحققي من الاتصال وحاولي مجددًا.');
+        } finally {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalHTML;
+        }
+    });
+</script>
+
+</body>
+</html>

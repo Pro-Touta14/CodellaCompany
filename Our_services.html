@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services</title>
+
+<!-- استدعاء مكتبة الأيقونات -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+     body{
+            margin: 0px;
+            background-color: #0c0c0c;
+            color: #f1c605;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        #divlinks{
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            background-color: #0c0c0c;
+            box-shadow: 5px 5px 5px #fad530 ;
+        }
+        #divlinks a{
+            color: white;
+        text-decoration: none;
+        font-size: 20px;
+        transition: 0.4s ease;
+        padding: 8px 15px;
+        border-radius: 8px;
+        
+        }
+         #divlinks a:hover{
+          background: linear-gradient(90deg, #f1c605, #fff6b7);
+        color: black;
+        box-shadow: 0 0 15px #f1c605;
+        transform: scale(1.1);
+         }
+
+    /* عنوان الصفحة */
+    #h1title {
+        text-align: center;
+            font-size: 50px;
+            text-shadow: 1px 1px 1px white;
+    }
+
+    /* القائمة الرئيسية بشكل شبكة */
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: auto;
+        max-width: 900px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    ul li {
+        background: #1a1a1a;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 0 10px rgba(241, 198, 5, 0.2);
+        text-align: center;
+        font-size: 18px;
+        transition: 0.4s ease;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* أزلنا شكل الرابط */
+    ul li a {
+        all: unset; /* يلغي كل تنسيقات الرابط الافتراضية */
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    ul li i {
+        font-size: 22px;
+        color: #f1c605;
+    }
+
+    /* تأثير عند المرور */
+    ul li:hover {
+        background: linear-gradient(145deg, #f1c605, #fff6b7);
+        color: black;
+        box-shadow: 0 0 20px #f1c605;
+        transform: scale(1.05);
+        font-weight: bold;
+    }
+
+    ul li:hover i {
+        color: black;
+    }
+    .social-links {
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
+    padding: 20px;
+  }
+    .social-links a {
+    color: white; 
+    text-decoration: none; 
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease;
+  }
+
+  .social-links a:hover {
+    color: #FFD700; 
+  }
+   footer{
+            font-size: 20px;
+            color:#fad530;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 5px 5px 5px #fad530 ;
+         }
+         h2{
+             text-align: center;
+              text-shadow: 1px 1px 1px white;
+         }
+</style>
+</head>
+<body>
+
+    <img src="Titi.png" style="width: 100%; height: 350px;"/>
+
+    <div id="divlinks">
+        <a href="welcome.html">Welcome</a>
+        <a href="HomePageCodella.html">About</a>
+        <a href="Our_services.html">Our Services</a>
+        <a href="Contact_us.html">Contact Us</a>
+    </div>
+
+    <h1 id="h1title">Company Services :</h1>
+    <h2>Our Current Service :</h2>
+    <br>
+    <br>
+    <br>
+
+    <div>
+        <ul>
+            <li><a href="WebsitesCreations.html"><i class="fas fa-globe"></i> Websites & Web Applications</a></li>
+            <li><a href="CreationsAppMobile.html"><i class="fas fa-mobile-alt"></i> Mobile Applications</a></li>
+            <li><a href="CreationsAppComputer.html"><i class="fas fa-desktop"></i> Computer Applications</a></li>
+            <li><a href="Motivation.html"><i class="fas fa-fire"></i> Motivation to Regain Passion</a></li>
+            <li><a href="Plan Programming.html"><i class="fas fa-route"></i> Plan Your Programming Path</a></li>
+            <li><a href="GradationNotes.html"><i class="fas fa-graduation-cap"></i> Graduation Notes</a></li>
+        </ul>
+    </div>
+    <br>
+    <br>
+    <h2>Our Service Is Being Developed Soon :</h2>
+<br>
+<div>
+    <ul>
+        <li><a href="#"><i class="fas fa-shield-alt"></i> Website Security</a></li>
+        <li><a href="#"><i class="fas fa-lock"></i> Mobile Application Security</a></li>
+        <li><a href="#"><i class="fas fa-user-shield"></i> Computer Application Security</a></li>
+        <li><a href="#"><i class="fas fa-tools"></i> Phone Maintenance</a></li>
+        <li><a href="#"><i class="fas fa-laptop-medical"></i> Computer Maintenance</a></li>
+        <li><a href="#"><i class="fas fa-code"></i> Jaloul Provides Programming Exercises</a></li>
+    </ul>
+</div>
+    <br>
+    <br>
+    <br>
+    <br>
+   <br>
+   <div class="social-links">
+  <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+  <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+  <a href="#"><i class="fab fa-telegram"></i> Telegram</a>
+  <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+  <a href="#"><i class="fab fa-tiktok"></i> TikTok</a>
+  <a href="mailto:info@codella.com"><i class="fas fa-envelope"></i> Email</a>
+</div>
+<br>
+<br>
+<footer>
+        Codella &nbsp; - &nbsp;All rights reserved &copy; 2025
+   </footer>
+
+</body>
+</html>

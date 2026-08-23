@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regain Your Passion</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #0c0c0c;
+        color: #fff;
+        overflow-x: hidden;
+    }
+
+    /* Golden sparkle background */
+    .gold-bg {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(circle, rgba(241,198,5,0.15) 1px, transparent 1px);
+        background-size: 50px 50px;
+        animation: moveBg 10s linear infinite;
+        z-index: -1;
+    }
+    @keyframes moveBg {
+        from { background-position: 0 0; }
+        to { background-position: 100px 100px; }
+    }
+
+    header {
+        text-align: center;
+        padding: 50px 20px;
+    }
+    header h1 {
+        font-size: 38px;
+        color: #f1c605;
+        text-shadow: 0 0 15px rgba(241,198,5,0.7);
+    }
+    header p {
+        font-size: 20px;
+        color: #ddd;
+        max-width: 650px;
+        margin: auto;
+    }
+
+    /* Typewriter effect */
+    .typewriter {
+        border-right: 3px solid #f1c605;
+        display: inline-block;
+        overflow: hidden;
+        white-space: nowrap;
+        animation: typing 4s steps(40, end), blink 0.75s step-end infinite;
+    }
+    @keyframes typing {
+        from { width: 0 }
+        to { width: 100% }
+    }
+    @keyframes blink {
+        50% { border-color: transparent }
+    }
+
+    /* Form styling */
+    form {
+        background: rgba(20, 20, 20, 0.9);
+        max-width: 500px;
+        margin: 40px auto;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(241,198,5,0.3);
+        text-align: center;
+        animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    input {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 8px;
+        background: #1a1a1a;
+        color: white;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+    input:focus {
+        outline: none;
+        box-shadow: 0 0 10px #f1c605;
+        background: #222;
+    }
+
+    button {
+        margin-top: 15px;
+        padding: 12px 25px;
+        background: linear-gradient(90deg, #f1c605, #fff6b7);
+        border: none;
+        border-radius: 8px;
+        color: #000;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        width: 100%;
+    }
+    button:hover {
+        box-shadow: 0 0 15px #f1c605;
+        transform: scale(1.05);
+    }
+
+    /* Telegram link */
+    .telegram-link {
+        display: inline-block;
+        margin-top: 25px;
+        padding: 12px 20px;
+        background: #0088cc;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+    .telegram-link:hover {
+        background: #00aaff;
+        box-shadow: 0 0 15px #00aaff;
+    }
+</style>
+</head>
+<body>
+
+<div class="gold-bg"></div>
+
+<header>
+    <h1 class="typewriter">It's time to reignite your passion 🔥</h1>
+    <p>Sometimes, all we need is a little spark to remind us why we started. Let’s bring back your motivation together.</p>
+</header>
+
+<form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <button type="submit">Send Me Motivation</button>
+</form>
+
+<div style="text-align:center;">
+    <a href="https://t.me/+8RSX8482Ko40ZDE0" target="_blank" class="telegram-link">Join Our Telegram Channel 🚀</a>
+</div>
+
+</body>
+</html>
